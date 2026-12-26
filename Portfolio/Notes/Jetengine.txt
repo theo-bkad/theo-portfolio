@@ -1,0 +1,28 @@
+NAME: Theo Benmeziane
+DISCIPLINE: High school junior (Mechanical Engineering / CAD)
+LINKS:
+LinkedIn: www.linkedin.com/in/theo-benmeziane-729ba1443
+Email: Theo.Bnmeziane@icloud.com
+
+High school junior building giant CAD assemblies and figuring out how to test them without crashing my PC.
+
+
+PROJECT 1: 1,008-BODY DUAL-SPOOL TURBOFAN ASSEMBLY
+
+MEDIA_FILES: media/turbofan-neutral-0deg.png, media/turbofan-aft-8deg.png
+CAD_TOOL: SolidCraft
+STATUS: Completed
+
+1,008-body dual-spool turbofan model with 23 master parameters and a 20-petal nozzle shifted 46 mm back (X=2400 mm limit).
+
+WHAT I BUILT:
+Built and kept track of a 1,008-body LP/HP turbofan with 17 rotor stages and rear exhaust parts.
+Checked 86 rear bodies in a test copy at 0° and +8° with actuator extensions 1–8 turned on and got zero collisions.
+
+CONSTRAINTS & TRADE-OFFS:
+Kept all experiments inside a separate test copy so I wouldn't mess up the master file.
+Left it as loose bodies on a grounded root for now instead of turning everything into sub-assemblies first.
+
+WHAT BROKE / HARDEST PART & FIX:
+Issue: Full interference checks timed out at 60 seconds with 414 unchecked pairs and a few actuator link brackets clipped by a couple millimeters at full travel.
+Fix: Split the checks by bounding box (85 rear bodies, then 86 with the extension on) and tweaked the clevis offsets until the 0° and +8° checks came back clean.
